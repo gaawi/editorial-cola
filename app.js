@@ -2807,7 +2807,12 @@ let seleccion = null, ocultarNota = null;
 // On iPhone the button stays put at the bottom of the screen while words are
 // being selected: next to the selection it went under the status bar or hid
 // while the handles were dragged (Nov 26).
-document.addEventListener('selectionchange', () => {
+// iPhone does not always send selectionchange while the handles move inside a
+// scrolling panel, so the selection is also checked when the finger lifts.
+document.addEventListener('touchend', () => setTimeout(revisarSeleccion, 80), { passive: true });
+document.addEventListener('selectionchange', revisarSeleccion);
+function revisarSeleccion() {
+  if (notaEnCurso || !cajaNota.hidden) return;
   const sel = getSelection();
   const texto = String(sel || '').replace(/\s+/g, ' ').trim();
   const nodo = sel && sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
@@ -2822,7 +2827,7 @@ document.addEventListener('selectionchange', () => {
   seleccion = { texto: texto.slice(0, 500), clave: zona.dataset.claveNotas, extra: extraNota(zona), rango: sel.getRangeAt(0).cloneRange() };
   botonNota.querySelector('span').textContent = `Add note · ${texto.split(' ').length} ${texto.split(' ').length === 1 ? 'word' : 'words'}`;
   botonNota.hidden = false;
-});
+}
 let notaEnCurso = false;
 async function accionNota() {
   const s = seleccion;

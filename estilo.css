@@ -1539,3 +1539,5 @@ body.en-pub { overflow: hidden; }
 .caja-nota-botones button { flex: 1; height: 46px; border-radius: 12px; border: 0; font: 700 15px var(--ui, system-ui); }
 .caja-nota-no { background: #efedf7; color: #14102B; }
 .caja-nota-si { background: #6B3BFF; color: #fff; }
+/* Messages above every full-screen view (in Published they were hidden behind it). */
+.aviso { z-index: 600 !important; }

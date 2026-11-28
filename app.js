@@ -2436,7 +2436,8 @@ function prepararRevista(s) {
     rev.style.setProperty('--ph', pag.clientHeight + 'px');
     // The cover is its own page, outside the columns (Safari left an empty
     // page after it when it was the first column).
-    rev.dataset.n = String(1 + Math.max(1, Math.round(pag.scrollWidth / w)));
+    // Round up: a few lines spilling into one more column are one more page.
+    rev.dataset.n = String(1 + Math.max(1, Math.ceil(pag.scrollWidth / w - 0.02)));
     irPagina(rev, Number(rev.dataset.p || 0));
   };
   if (!rev.dataset.oye) marcarCitas(rev, rev.dataset.claveNotas);
@@ -2444,7 +2445,23 @@ function prepararRevista(s) {
   if (!rev.dataset.oye) {
     rev.dataset.oye = '1';
     // Photos change the layout as they arrive: count the pages again.
-    rev.querySelectorAll('img').forEach((im) => im.addEventListener('load', medir, { once: true }));
+    rev.querySelectorAll('img').forEach((im) => {
+      im.addEventListener('load', medir);
+      // A photo that fails (the image server can be slow with photos nobody
+      // has opened for a while) is tried again once; if it fails again, its
+      // figure goes away so there is no empty box, and the pages are recounted.
+      im.addEventListener('error', () => {
+        if (!im.dataset.reintento) {
+          im.dataset.reintento = '1';
+          setTimeout(() => { im.src = im.src + (im.src.includes('?') ? '&' : '?') + 'r=' + Date.now(); }, 1500);
+        } else {
+          (im.closest('figure') || im).remove();
+          medir();
+        }
+      });
+    });
+    // And once more when everything has arrived (fonts, late photos).
+    setTimeout(medir, 2500);
   }
 }
 function irPagina(rev, p) {

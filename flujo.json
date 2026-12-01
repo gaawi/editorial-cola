@@ -2273,6 +2273,11 @@
      "accion": "sugerir",
      "quien": "gaawi",
      "fecha": "2026-11-25T00:29:39.930Z"
+    },
+    {
+     "accion": "sugerir",
+     "quien": "gaawi",
+     "fecha": "2026-12-01T21:24:00.275Z"
     }
    ],
    "sugerencias": [
@@ -2291,6 +2296,12 @@
      "hecha": true,
      "respuesta": "Their photo is only 720 px wide, and their website has no bigger one. Could you ask them for a high-resolution photo? I'll swap it in when it arrives.",
      "fechaRespuesta": "2026-11-25T15:17:44.330Z"
+    },
+    {
+     "texto": "Busca otra foto",
+     "quien": "gaawi",
+     "fecha": "2026-12-01T21:24:00.275Z",
+     "hecha": false
     }
    ]
   },

@@ -1236,8 +1236,11 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/es-amigos-giving-tuesday-ig-1.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.instagram.com/p/DgbNWKimC4J/",
+     "id": "18657388969002902",
+     "publicadoEl": "2026-12-01T23:55:36.875Z"
     },
     {
      "red": "fb",

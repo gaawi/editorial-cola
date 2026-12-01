@@ -1955,6 +1955,11 @@
      "accion": "sugerir",
      "quien": "gaawi",
      "fecha": "2026-11-25T00:28:07.634Z"
+    },
+    {
+     "accion": "aprobar",
+     "quien": "gaawi",
+     "fecha": "2026-12-01T21:23:33.721Z"
     }
    ],
    "sugerencias": [
@@ -1998,7 +2003,8 @@
      "respuesta": "Now a poster: yellow background, \"Braña Sonora\" in large type, the stickers \"¡Nuevo proyecto!\", \"Julio 2026 · diciembre 2027\" and \"Vaqueiros · hórreos · tonada\", and the Ministry logo. No hórreo photo. The caption opens with \"¡Nuevo proyecto!\".",
      "fechaRespuesta": "2026-11-25T15:17:44.330Z"
     }
-   ]
+   ],
+   "fase": "aprobado"
   },
   "es/ritmo-con-senas": {
    "historial": [

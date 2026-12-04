@@ -1203,8 +1203,11 @@
       "https://creartbox-media-cdn.b-cdn.net/adarimages/ADAR_Eventos/2021/14_Concierto_de_Inauguracion_en_Leiguarda/image72.jpg",
       "https://creartbox-media-cdn.b-cdn.net/adarimages/ADAR_Eventos/2021/14_Concierto_de_Inauguracion_en_Leiguarda/image67.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.instagram.com/p/Dgiaq0pkwds/",
+     "id": "17976411030189731",
+     "publicadoEl": "2026-12-04T19:06:43.371Z"
     },
     {
      "red": "fb",

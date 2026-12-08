@@ -974,8 +974,11 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-last-week-fb-1.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.facebook.com/473145069546753_1906695014796097",
+     "id": "473145069546753_1906695014796097",
+     "publicadoEl": "2026-12-08T17:02:54.713Z"
     }
    ]
   },

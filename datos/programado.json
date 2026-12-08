@@ -961,8 +961,11 @@
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-last-week-ig-3.jpg",
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-last-week-ig-4.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.instagram.com/p/DgsfcHwl21z/",
+     "id": "18246194098316403",
+     "publicadoEl": "2026-12-08T17:00:47.591Z"
     },
     {
      "red": "fb",

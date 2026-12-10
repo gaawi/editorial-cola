@@ -769,8 +769,11 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-story-tomorrow-st-1.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.instagram.com/stories/creartboxnyc/4049379371961629665",
+     "id": "18136268525480031",
+     "publicadoEl": "2026-12-10T23:01:12.066Z"
     }
    ]
   },

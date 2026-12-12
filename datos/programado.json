@@ -1,6 +1,6 @@
 {
  "_ayuda": "Copia de lo que hay en Metricool (programado y publicado), con su hora de Nueva York, estado por red y el texto tal como está allí. Se sincroniza desde Metricool; los borradores no cuentan.",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-12T17:29:04.531Z",
  "calendario": "https://app.metricool.com/planner/calendar?blogId=7487042",
  "posts": {
   "en/currents-programme-online": {
@@ -1545,7 +1545,8 @@
      "via": "meta",
      "url": "https://www.instagram.com/p/Dg2zyioDOaZ/",
      "id": "17917123245583713",
-     "publicadoEl": "2026-12-12T17:11:03.172Z"
+     "publicadoEl": "2026-12-12T17:11:03.172Z",
+     "nota": "Pidió borrarlo: la API no deja borrar en Instagram, lo borra él en la app."
     },
     {
      "red": "fb",
@@ -1554,11 +1555,12 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-gracias-fb-1.jpg"
      ],
-     "estado": "publicado",
+     "estado": "borrado",
      "via": "meta",
      "url": "https://www.facebook.com/473145069546753_1911924224273176",
      "id": "473145069546753_1911924224273176",
-     "publicadoEl": "2026-12-12T17:12:09.004Z"
+     "publicadoEl": "2026-12-12T17:12:09.004Z",
+     "borradoEl": "2026-12-12T17:29:04.531Z"
     }
    ],
    "marca": "creartbox"
@@ -1577,7 +1579,8 @@
      "via": "meta",
      "url": "https://www.instagram.com/stories/creartboxnyc/4050653868274261763",
      "id": "18124066154060711",
-     "publicadoEl": "2026-12-12T17:13:19.900Z"
+     "publicadoEl": "2026-12-12T17:13:19.900Z",
+     "nota": "Pidió borrarlo: la API no deja borrar en Instagram, lo borra él en la app."
     }
    ],
    "marca": "creartbox"

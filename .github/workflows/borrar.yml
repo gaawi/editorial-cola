@@ -1,0 +1,38 @@
+# Borra posts ya publicados por su id de Meta. Solo cuando él lo pide.
+name: Borrar
+
+on:
+  workflow_dispatch:
+    inputs:
+      marca:
+        description: 'adar o creartbox'
+        default: 'creartbox'
+      ids:
+        description: 'Ids de Meta, separados por espacios'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Borrar
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_TOKEN_ADAR: ${{ secrets.META_TOKEN_ADAR }}
+          FB_PAGE_ID_ADAR: ${{ secrets.FB_PAGE_ID_ADAR }}
+          IG_USER_ID_ADAR: ${{ secrets.IG_USER_ID_ADAR }}
+          MARCA: ${{ inputs.marca }}
+          IDS: ${{ inputs.ids }}
+        run: node herramientas/borrar.mjs "$MARCA" $IDS

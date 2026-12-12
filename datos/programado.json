@@ -1,6 +1,6 @@
 {
  "_ayuda": "Copia de lo que hay en Metricool (programado y publicado), con su hora de Nueva York, estado por red y el texto tal como está allí. Se sincroniza desde Metricool; los borradores no cuentan.",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-12T17:06:08.739Z",
  "calendario": "https://app.metricool.com/planner/calendar?blogId=7487042",
  "posts": {
   "en/currents-programme-online": {
@@ -1522,6 +1522,53 @@
     }
    ],
    "marca": "adar"
+  },
+  "en/winterlight-gracias": {
+   "tipo": "post",
+   "redes": [
+    {
+     "red": "ig",
+     "cuando": "2026-12-12T12:10:00-05:00",
+     "texto": "Thank you for last night's concert, Winterlight. ❄️\n\nFirst, to everyone who joined us at The DiMenna Center.\n\nTo our remarkable musicians: Emilie-Anne Gendron (@elgendron), violin; Julia Yang (@juliayangcello), cello; Guillermo Laporta, flute; Josefina Urraca, piano; and Matthew Cohen (@mcohenviola), viola.\n\nTo the composers whose music we shared: Hannah Selin, whose Tectonic Lullaby received its world premiere, Oliver Caplan, Maurice Ravel and Igor Stravinsky.\n\nTo our wonderful production team: Will Kleinschmidt and Beatrice Miller (front of house and production), Sally Neugarten (projections), Imran Vasanwala (video), Tao Ho (photography) and Kazuya Tsujio (piano tuning).\n\nTo Debbie Chou, Ellery Trafford and the entire team at The DiMenna Center (@thedimennacenter).\n\nTo our ticketing partners and all the organizations we collaborate with for helping us bring music to a wider community.\n\nAnd to everyone who moved a chair, set a light, coiled a cable or welcomed our audience. A concert like this takes a lot of people, and we are deeply grateful to each of you.\n\nWinterlight is supported, in part, by the New York State Council on the Arts with the support of the Office of the Governor and the New York State Legislature, and by public funds from the New York City Department of Cultural Affairs in partnership with the City Council.\n\nNext in our New York Series: Pressure and Release.\ncreartbox.nyc\n\n#CreArtBox #Winterlight #ChamberMusic #NewMusic #NYC",
+     "imagenes": [
+      "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-gracias-ig-1.jpg"
+     ],
+     "colaboradores": [
+      "elgendron",
+      "juliayangcello",
+      "mcohenviola"
+     ],
+     "estado": "en cola",
+     "via": "meta"
+    },
+    {
+     "red": "fb",
+     "cuando": "2026-12-12T12:12:00-05:00",
+     "texto": "Thank you for last night's concert, Winterlight. ❄️\n\nFirst, to everyone who joined us at The DiMenna Center.\n\nTo our remarkable musicians: Emilie-Anne Gendron (@elgendron), violin; Julia Yang (@juliayangcello), cello; Guillermo Laporta, flute; Josefina Urraca, piano; and Matthew Cohen (@mcohenviola), viola.\n\nTo the composers whose music we shared: Hannah Selin, whose Tectonic Lullaby received its world premiere, Oliver Caplan, Maurice Ravel and Igor Stravinsky.\n\nTo our wonderful production team: Will Kleinschmidt and Beatrice Miller (front of house and production), Sally Neugarten (projections), Imran Vasanwala (video), Tao Ho (photography) and Kazuya Tsujio (piano tuning).\n\nTo Debbie Chou, Ellery Trafford and the entire team at The DiMenna Center (@thedimennacenter).\n\nTo our ticketing partners and all the organizations we collaborate with for helping us bring music to a wider community.\n\nAnd to everyone who moved a chair, set a light, coiled a cable or welcomed our audience. A concert like this takes a lot of people, and we are deeply grateful to each of you.\n\nWinterlight is supported, in part, by the New York State Council on the Arts with the support of the Office of the Governor and the New York State Legislature, and by public funds from the New York City Department of Cultural Affairs in partnership with the City Council.\n\nNext in our New York Series: Pressure and Release.\nhttps://creartbox.nyc\n\n#CreArtBox #Winterlight #ChamberMusic #NewMusic #NYC",
+     "imagenes": [
+      "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-gracias-fb-1.jpg"
+     ],
+     "estado": "en cola",
+     "via": "meta"
+    }
+   ],
+   "marca": "creartbox"
+  },
+  "en/winterlight-gracias#historia": {
+   "tipo": "historia",
+   "redes": [
+    {
+     "red": "ig",
+     "cuando": "2026-12-13T12:00:00-05:00",
+     "texto": "",
+     "imagenes": [
+      "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-gracias-st-1.jpg"
+     ],
+     "estado": "en cola",
+     "via": "meta"
+    }
+   ],
+   "marca": "creartbox"
   }
  }
 }

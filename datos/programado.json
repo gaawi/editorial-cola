@@ -1629,8 +1629,11 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-gracias-v2-st-1.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.instagram.com/stories/creartboxnyc/4050663143725912345",
+     "id": "18387023503300444",
+     "publicadoEl": "2026-12-12T17:31:45.893Z"
     }
    ],
    "marca": "creartbox"

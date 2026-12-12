@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T17:43:35.498Z",
+ "generado": "2026-12-12T16:46:26.323Z",
  "origen": "gaawi/adar",
  "marcas": {
   "creartbox": {
@@ -2063,6 +2063,96 @@
       "fb": {
        "texto": "Tonight: Winterlight.\n\nhttps://www.eventbrite.com/e/winterlight-ravel-ma-mere-loye-stravinsky-petroushka-tickets-2004163929263",
        "asomo": "Tonight: Winterlight. https://www.eventbrite.com/e/winterlight-ravel-ma-mere-loye-stravinsky-petroushka-tickets-2004163929263",
+       "limite": 63206
+      }
+     },
+     "heredado": {
+      "estado": "",
+      "nota": "",
+      "publicado": {}
+     }
+    },
+    {
+     "publicadoEn": null,
+     "ventana": {
+      "desde": "2026-11-28",
+      "hasta": "2026-12-12",
+      "ancla": null,
+      "porque": "Lleva fecha propia: se aprueba antes y se publica ese día."
+     },
+     "tipo": null,
+     "concierto": null,
+     "estilo": "cinta",
+     "estilos": null,
+     "cifra": null,
+     "tabla": null,
+     "falta": "Los nombres (y las cuentas de Instagram) de los cinco músicos de la foto, para nombrarlos y etiquetarlos.",
+     "fotos": [],
+     "fotosEnteras": false,
+     "fotosExtra": [],
+     "apaisado": false,
+     "adorno": null,
+     "porque": "El día después del concierto: la foto de los cinco en el escenario y las gracias. Es lo que más se comparte después de un concierto.",
+     "pegatinasMuro": false,
+     "fondoAmbar": false,
+     "logo": null,
+     "sinMarca": false,
+     "colaboradores": null,
+     "kicker": null,
+     "formato": null,
+     "publicaEl": "2026-12-12",
+     "pegatinas": [
+      {
+       "texto": "Winterlight · Dec 11"
+      },
+      {
+       "texto": "The DiMenna Center"
+      },
+      {
+       "texto": "Next: creartbox.nyc",
+       "senal": true
+      }
+     ],
+     "cartel": null,
+     "trapecio": null,
+     "encuadre": null,
+     "encuadres": {
+      "fb": {
+       "y": 0.42
+      }
+     },
+     "clave": "en/winterlight-gracias",
+     "esBlog": false,
+     "blog": null,
+     "estadoWeb": null,
+     "cuerpo": null,
+     "lang": "en",
+     "slug": "winterlight-gracias",
+     "kind": "social",
+     "title": "Thank you, Winterlight",
+     "excerpt": "Thank you, Winterlight",
+     "image": "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/winterlight-2026-saludo.jpg",
+     "url": "https://creartbox.nyc",
+     "date": "2026-12-12",
+     "tags": [
+      "Winterlight"
+     ],
+     "slides": [
+      {
+       "type": "cover",
+       "title": "Thank you, Winterlight",
+       "body": ""
+      }
+     ],
+     "pies": {
+      "ig": {
+       "texto": "Last night at The DiMenna Center. ❄️\n\nThank you to everyone who came to Winterlight: the world premiere of Hannah Selin's Tectonic Lullaby, Oliver Caplan's Canciones de Monteverde, Ravel's Mother Goose, and Petroushka with five of us on stage.\n\nAnd thank you to the musicians who made it happen.\n\nNext in our New York Series: Pressure and Release. Dates at creartbox.nyc\n\n#CreArtBox #Winterlight #ChamberMusic #NewMusic #NYC",
+       "asomo": "Last night at The DiMenna Center. ❄️ Thank you to everyone who came to Winterlight: the world premiere of Hannah Selin's Tect…",
+       "limite": 2200
+      },
+      "fb": {
+       "texto": "Last night at The DiMenna Center. ❄️\n\nThank you to everyone who came to Winterlight: the world premiere of Hannah Selin's Tectonic Lullaby, Oliver Caplan's Canciones de Monteverde, Ravel's Mother Goose, and Petroushka with five of us on stage.\n\nAnd thank you to the musicians who made it happen.\n\nhttps://creartbox.nyc\n\n#CreArtBox #Winterlight #ChamberMusic #NewMusic #NYC",
+       "asomo": "Last night at The DiMenna Center. ❄️ Thank you to everyone who came to Winterlight: the world premiere of Hannah Selin's Tectonic Lullaby, Oliver Caplan's Canciones de Monteverde, Ravel's Mother Goose, and Petroushka with five of us on stage. And thank you to the musicians who made it happen. https://creartbox.nyc #CreArtBox #Winterlight #ChamberMusic #NewMusic #NYC",
        "limite": 63206
       }
      },

@@ -223,6 +223,7 @@ for (const nombre of marcas) {
         fotosExtra: (p.fotosExtra || []).map(urlImagen),
         apaisado: !!p.apaisado,
         adorno: p.adorno || null,
+        subtitulo: p.subtitulo || null,
         // Por qué este post y ese día, en una o dos frases.
         porque: p.porque || null,
         pegatinasMuro: !!p.pegatinasMuro,

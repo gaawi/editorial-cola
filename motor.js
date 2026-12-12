@@ -562,8 +562,17 @@ export function crearMotor(B) {
         ctx.font = `${TW} ${cf.size}px ${DISPLAY}`; ctx.fillStyle = B.overPhotoInk;
         const cy = arriba + rotSize * 2.2 + cf.size * 0.86;
         cf.lines.forEach((l, i) => ctx.fillText(l, pad, cy + i * cf.size * PLOMO));
+        let finTitulo = cy + (cf.lines.length - 1) * cf.size * PLOMO + cf.size * 0.32;
+        // `subtitulo`: a second, quieter line under the title (Dec 12: «Thank you»
+        // and, below, «for last night's concert»).
+        if (post.subtitulo) {
+          const ss = encajar(ctx, post.subtitulo, W - pad * 2 - safeRight, cf.size * 1.3, '400', DISPLAY, Math.round(cf.size * 0.42), Math.round(W * 0.035), 1.1);
+          ctx.font = `italic 400 ${ss.size}px ${DISPLAY}`; ctx.fillStyle = B.overPhotoInk;
+          const sy = finTitulo + ss.size * 0.9;
+          ss.lines.forEach((l, i) => ctx.fillText(l, pad, sy + i * ss.size * 1.1));
+          finTitulo = sy + (ss.lines.length - 1) * ss.size * 1.1 + ss.size * 0.55;
+        }
         ctx.fillStyle = B.accent;
-        const finTitulo = cy + (cf.lines.length - 1) * cf.size * PLOMO + cf.size * 0.32;
         ctx.fillRect(pad, finTitulo, Math.round(W * 0.16), Math.max(5, Math.round(W * 0.008)));
         // Las pegatinas, abajo, sobre el público: arriba tapaban lo que se ve.
         const nPeg = Math.min(3, (post.pegatinas || []).length);

@@ -1613,8 +1613,11 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-winterlight-gracias-v2-fb-1.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.facebook.com/473145069546753_1911944730937792",
+     "id": "473145069546753_1911944730937792",
+     "publicadoEl": "2026-12-12T17:31:51.297Z"
     }
    ],
    "marca": "creartbox"

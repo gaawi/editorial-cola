@@ -785,7 +785,7 @@ async function pintarFacebook(p) {
   const hechaFb = imagenHecha(p, 'fb');
   caja.insertBefore(
     hechaFb ? fotoSuelta(hechaFb, true)
-      : p.fotos && p.fotos.length ? fotoSuelta(p.fotos[0], p.fotosEnteras) : await lienzo(p, p.slides[0], 0, 1, 'fb'),
+      : p.fotos && p.fotos.length ? fotoSuelta(p.fotos[0], p.fotosEnteras) : await lienzo(p, p.slides[0], 0, 1, p.fbCuadrada ? 'cuadrada' : 'fb'),
     caja.querySelector('.fb-acciones')
   );
   return caja;

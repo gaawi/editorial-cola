@@ -35,7 +35,7 @@ for (const f of plan) {
   const base = f.clave.replace(/\//g, '-');
   const soloHistoria = p.formato === 'historia';
   const conHistoria = soloHistoria || f.historia !== false;
-  const formatos = soloHistoria ? { story: 'story' } : { ig: 'ig', fb: 'fb', ...(conHistoria ? { story: 'story' } : {}) };
+  const formatos = soloHistoria ? { story: 'story' } : { ig: 'ig', fb: p.fbCuadrada ? 'cuadrada' : 'fb', ...(conHistoria ? { story: 'story' } : {}) };
   const hechas = await imagenesDe({ marca: f.marca, clave: f.clave, formatos, carrusel: true });
   const copia = async (rutas, sufijo, tope = 99) => {
     const urls = [];

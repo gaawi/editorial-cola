@@ -224,6 +224,8 @@ for (const nombre of marcas) {
         apaisado: !!p.apaisado,
         adorno: p.adorno || null,
         subtitulo: p.subtitulo || null,
+        // Facebook in a square (1080×1080) instead of wide, when the text needs room.
+        fbCuadrada: !!p.fbCuadrada,
         // Por qué este post y ese día, en una o dos frases.
         porque: p.porque || null,
         pegatinasMuro: !!p.pegatinasMuro,

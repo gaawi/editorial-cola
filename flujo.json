@@ -3578,6 +3578,58 @@
      ]
     }
    }
+  },
+  "en/open-call-extended": {
+   "historial": [
+    {
+     "accion": "preparar",
+     "quien": "claude",
+     "fecha": "2026-12-13T21:10:11.728Z"
+    },
+    {
+     "accion": "confirmar",
+     "quien": "claude",
+     "fecha": "2026-12-13T21:10:11.758Z",
+     "nota": "Lo pidió en el chat: programar el 15."
+    }
+   ],
+   "fase": "confirmado",
+   "preparado": {
+    "en/open-call-extended": {
+     "tipo": "post",
+     "redes": [
+      {
+       "red": "ig",
+       "cuando": "2026-12-15T12:00:00-05:00",
+       "texto": "We're extending the deadline of our Open Call to December 20.\n\nWe've received many questions about specific cases, and we want to answer each one before the call closes. So you have five more days.\n\nCA1/2026, for composers of any nationality.\nCA2/2026, for American composers.\nTwo works, any instrumentation, any career stage.\n\nNew deadline: December 20, 2026.\nGuidelines and application at creartbox.nyc.\n\n#CreArtBox #OpenCall #NewMusic #Composers",
+       "imagenes": [
+        "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-extended-ig-1.jpg"
+       ]
+      },
+      {
+       "red": "fb",
+       "cuando": "2026-12-15T12:02:00-05:00",
+       "texto": "We're extending the deadline of our Open Call to December 20.\n\nWe've received many questions about specific cases, and we want to answer each one before the call closes. So you have five more days.\n\nCA1/2026, for composers of any nationality.\nCA2/2026, for American composers.\nTwo works, any instrumentation, any career stage.\n\nNew deadline: December 20, 2026.\nhttps://creartbox.nyc/opportunities.html\n\n#CreArtBox #OpenCall #NewMusic #Composers",
+       "imagenes": [
+        "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-extended-fb-1.jpg"
+       ]
+      }
+     ]
+    },
+    "en/open-call-extended#historia": {
+     "tipo": "historia",
+     "redes": [
+      {
+       "red": "ig",
+       "cuando": "2026-12-15T18:00:00-05:00",
+       "texto": "",
+       "imagenes": [
+        "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-extended-st-1.jpg"
+       ]
+      }
+     ]
+    }
+   }
   }
  },
  "ideas": [

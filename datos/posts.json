@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T17:29:38.471Z",
+ "generado": "2026-12-13T21:10:09.709Z",
  "origen": "gaawi/adar",
  "marcas": {
   "creartbox": {
@@ -2388,6 +2388,95 @@
       "fb": {
        "texto": "One week left. Our open call for composers closes on December 15.\n\nCA1/2026, for composers of any nationality.\nCA2/2026, for American composers.\n\nTwo works, any instrumentation, any career stage.\n\nhttps://creartbox.nyc/opportunities.html\n\n#CreArtBox #OpenCall #NewMusic #Composers",
        "asomo": "One week left. Our open call for composers closes on December 15. CA1/2026, for composers of any nationality. CA2/2026, for American composers. Two works, any instrumentation, any career stage. https://creartbox.nyc/opportunities.html #CreArtBox #OpenCall #NewMusic #Composers",
+       "limite": 63206
+      }
+     },
+     "heredado": {
+      "estado": "",
+      "nota": "",
+      "publicado": {}
+     }
+    },
+    {
+     "publicadoEn": null,
+     "ventana": {
+      "desde": "2026-12-01",
+      "hasta": "2026-12-15",
+      "ancla": null,
+      "porque": "Lleva fecha propia: se aprueba antes y se publica ese día."
+     },
+     "tipo": null,
+     "concierto": null,
+     "estilo": "cinta",
+     "estilos": null,
+     "cifra": null,
+     "tabla": null,
+     "falta": null,
+     "fotos": [],
+     "fotosEnteras": false,
+     "fotosExtra": [],
+     "apaisado": false,
+     "adorno": null,
+     "subtitulo": null,
+     "fbCuadrada": false,
+     "porque": "Pidió alargar la Open Call del 15 al 20 de diciembre: hay muchas consultas concretas que contestar. Sale el mismo día 15, cuando cerraba.",
+     "pegatinasMuro": true,
+     "fondoAmbar": false,
+     "logo": null,
+     "sinMarca": false,
+     "colaboradores": null,
+     "kicker": null,
+     "formato": null,
+     "publicaEl": "2026-12-15",
+     "pegatinas": [
+      {
+       "texto": "New deadline · Dec 20"
+      },
+      {
+       "texto": "CA1 & CA2 / 2026"
+      },
+      {
+       "texto": "Apply: creartbox.nyc",
+       "senal": true
+      }
+     ],
+     "cartel": null,
+     "trapecio": null,
+     "encuadre": null,
+     "encuadres": null,
+     "clave": "en/open-call-extended",
+     "esBlog": false,
+     "blog": null,
+     "estadoWeb": null,
+     "cuerpo": null,
+     "lang": "en",
+     "slug": "open-call-extended",
+     "kind": "social",
+     "title": "Open Call extended to December 20",
+     "excerpt": "Open Call extended to December 20",
+     "image": "https://creartbox-archive.b-cdn.net/archive-creartbox/2026-10-30-currents-photos/web/_DSC0466.jpg",
+     "url": "https://creartbox.nyc/opportunities.html",
+     "date": "2026-12-15",
+     "tags": [
+      "OpenCall",
+      "Composers"
+     ],
+     "slides": [
+      {
+       "type": "cover",
+       "title": "Open Call extended to December 20",
+       "body": ""
+      }
+     ],
+     "pies": {
+      "ig": {
+       "texto": "We're extending the deadline of our Open Call to December 20.\n\nWe've received many questions about specific cases, and we want to answer each one before the call closes. So you have five more days.\n\nCA1/2026, for composers of any nationality.\nCA2/2026, for American composers.\nTwo works, any instrumentation, any career stage.\n\nNew deadline: December 20, 2026.\nGuidelines and application at creartbox.nyc.\n\n#CreArtBox #OpenCall #NewMusic #Composers",
+       "asomo": "We're extending the deadline of our Open Call to December 20. We've received many questions about specific cases, and we want…",
+       "limite": 2200
+      },
+      "fb": {
+       "texto": "We're extending the deadline of our Open Call to December 20.\n\nWe've received many questions about specific cases, and we want to answer each one before the call closes. So you have five more days.\n\nCA1/2026, for composers of any nationality.\nCA2/2026, for American composers.\nTwo works, any instrumentation, any career stage.\n\nNew deadline: December 20, 2026.\nhttps://creartbox.nyc/opportunities.html\n\n#CreArtBox #OpenCall #NewMusic #Composers",
+       "asomo": "We're extending the deadline of our Open Call to December 20. We've received many questions about specific cases, and we want to answer each one before the call closes. So you have five more days. CA1/2026, for composers of any nationality. CA2/2026, for American composers. Two works, any instrumentation, any career stage. New deadline: December 20, 2026. https://creartbox.nyc/opportunities.html #CreArtBox #OpenCall #NewMusic #Composers",
        "limite": 63206
       }
      },

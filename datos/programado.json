@@ -1683,8 +1683,11 @@
      "imagenes": [
       "https://raw.githubusercontent.com/gaawi/editorial-cola/main/imagenes/en-open-call-extended-st-1.jpg"
      ],
-     "estado": "en cola",
-     "via": "meta"
+     "estado": "publicado",
+     "via": "meta",
+     "url": "https://www.instagram.com/stories/creartboxnyc/4053003037757195752",
+     "id": "17973577487964104",
+     "publicadoEl": "2026-12-15T23:00:46.084Z"
     }
    ],
    "marca": "creartbox"
